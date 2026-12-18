@@ -12,13 +12,13 @@ class Solution:
         zero_count = 0
         maximum = 0
         for right in range(len(nums)):
-            if nums[right] == 0:          # новий елемент зайшов у вікно
+            if nums[right] == 0:
                 zero_count += 1
-            while zero_count > k:         # вікно погане — стискаємо зліва
+            while zero_count > k:
                 if nums[left] == 0:
                     zero_count -= 1
                 left += 1
-            maximum = max(maximum, right - left + 1)   # вікно тепер допустиме
+            maximum = max(maximum, right - left + 1)
         return maximum
 
 
