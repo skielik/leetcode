@@ -12,3 +12,4 @@ My Python solutions to LeetCode problems.
 | 605 | [Can Place Flowers](https://leetcode.com/problems/can-place-flowers/) | Easy | Greedy, array | [Python](605-can-place-flowers.py) |
 | 345 | [Reverse Vowels of a String](https://leetcode.com/problems/reverse-vowels-of-a-string/) | Easy | Strings, collect and reverse | [Python](345-reverse-vowels-of-a-string.py) |
 | 151 | [Reverse Words in a String](https://leetcode.com/problems/reverse-words-in-a-string/) | Medium | Strings, manual split | [Python](151-reverse-words-in-a-string.py) |
+| 1004 | [Max Consecutive Ones III](https://leetcode.com/problems/max-consecutive-ones-iii/) | Medium | Sliding Window (variable size) | [Python](1004-max-consecutive-ones-iii.py) |
