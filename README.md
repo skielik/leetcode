@@ -16,3 +16,4 @@ My Python solutions to LeetCode problems.
 | 1493 | [Longest Subarray of 1's After Deleting One Element](https://leetcode.com/problems/longest-subarray-of-1s-after-deleting-one-element/) | Medium | Sliding Window (variable size) | [Python](1493-longest-subarray-of-1s-after-deleting-one-element.py) |
 | 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | Prefix / Suffix Products | [Python](238-product-of-array-except-self.py) |
 | 334 | [Increasing Triplet Subsequence](https://leetcode.com/problems/increasing-triplet-subsequence/) | Medium | Prefix Min / Suffix Max | [Python](334-increasing-triplet-subsequence.py) |
+| 443 | [String Compression](https://leetcode.com/problems/string-compression/) | Medium | Two Pointers (read / write) | [Python](443-string-compression.py) |
